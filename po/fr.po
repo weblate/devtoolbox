@@ -6,50 +6,53 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: devtoolbox\n"
-"Report-Msgid-Bugs-To: \n"
+"Report-Msgid-Bugs-To: alessandro@iepure.me\n"
 "POT-Creation-Date: 2026-12-16 13:41+0100\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-12-20 03:51+0000\n"
+"Last-Translator: Julien Humbert <julroy67@users.noreply.hosted.weblate.org>\n"
+"Language-Team: French <https://hosted.weblate.org/projects/devtoolbox/"
+"devtoolbox/fr/>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #. TRANSLATORS: do not translate
 #: data/me.iepure.devtoolbox.desktop.in.in:6
 msgid "@app-name@"
-msgstr ""
+msgstr "@app-name@"
 
 #: data/me.iepure.devtoolbox.desktop.in.in:7
 #: data/me.iepure.devtoolbox.metainfo.xml.in:15
 msgid "Dev tools at your fingertips"
-msgstr ""
+msgstr "Outils de développement à portée de main"
 
 #: data/me.iepure.devtoolbox.desktop.in.in:13
 msgid "JSON;YAML;YML;XML;HTML;CSS;SQL;JavaScript;Validate;Validator;Converter;Convert;Timestamp;bmp;gif;icns;jpeg;png;tiff;webp;Image;Base;Parser;CRON;GZip;Compressor;Decompressor;Hash;Regex;Compare;URL;Minify;Generator;Generate;UUID;Random;QR;chmod;Contrast;Color;Text;Diff;Case;Markdown;Preview;Lorem;Ipsum;"
 msgstr ""
+"JSON;YAML;YML;XML;HTML;CSS;SQL;JavaScript;Valider;Validateur;Convertisseur;Conversion;Timestamp;bmp;gif;icns;jpeg;png;tiff;webp;Image;Base;Parser;CRON;GZip;Compresseur;Décompresseur;Hash;Regex;Comparer;URL;Minifier;Generateur;Generer;UUID;Random;QR;chmod;Contrast;Color;Text;Diff;Case;Markdown;Prévisualiser;Lorem;Ipsum;"
 
 #: data/me.iepure.devtoolbox.gschema.xml:14
 msgid "Window width"
-msgstr ""
+msgstr "Largeur de la fenêtre"
 
 #: data/me.iepure.devtoolbox.gschema.xml:18
 msgid "Window height"
-msgstr ""
+msgstr "Hauteur de la fenêtre"
 
 #: data/me.iepure.devtoolbox.gschema.xml:22
 msgid "Window maximized"
-msgstr ""
+msgstr "Fenêtre maximisée"
 
 #: data/me.iepure.devtoolbox.gschema.xml:55
 msgid "Last used tool"
-msgstr ""
+msgstr "Dernier outil utilisé"
 
 #: data/me.iepure.devtoolbox.gschema.xml:59
 msgid "Sidebar open"
-msgstr ""
+msgstr "Barre latérale ouverte"
 
 #: data/me.iepure.devtoolbox.metainfo.xml.in:22
 msgid ""
@@ -57,24 +60,29 @@ msgid ""
 "again that website of which you don't recall the name just for a quick "
 "conversion, this is the right app for you."
 msgstr ""
+"Si vous êtes fatigué de chercher sans cesse en ligne le bon outil ou de "
+"retrouver ce site Web dont vous ne vous souvenez pas du nom juste pour une "
+"conversion rapide, c'est la bonne application pour vous."
 
 #: data/me.iepure.devtoolbox.metainfo.xml.in:26
 msgid ""
 "This is a collection of powerful yet simple-to-use tools to solve the most "
 "common daily development problems."
 msgstr ""
+"Il s'agit d'une collection d'outils puissants mais simples à utiliser pour "
+"résoudre les problèmes de développement quotidiens les plus courants."
 
 #: data/me.iepure.devtoolbox.metainfo.xml.in:29
 msgid "Includes:"
-msgstr ""
+msgstr "Comprend :"
 
 #: data/me.iepure.devtoolbox.metainfo.xml.in:31
 msgid "Converters between different data formats (JSON, YAML, TOML)"
-msgstr ""
+msgstr "Convertisseurs entre différents formats de données (JSON, YAML, TOML)"
 
 #: data/me.iepure.devtoolbox.metainfo.xml.in:32
 msgid "CRON expressions parser"
-msgstr ""
+msgstr "Analyseur d'expressions CRON"
 
 #: data/me.iepure.devtoolbox.metainfo.xml.in:33
 msgid "Formatters and minifiers for common programming languages"
